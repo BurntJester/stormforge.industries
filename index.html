@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stormforge Industries</title>
+    <style>
+        :root {
+            --bg-dark: rgb(20, 20, 20);
+            --text-light: #f5f5f5;
+            --accent-publishing: #b22222;
+            --accent-directives: #4682b4;
+        }
+        
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            text-align: center;
+            /* SIGNIFICANT HEADROOM ADDED (6rem top, 4rem bottom) */
+            padding: 6rem 0 4rem 0;
+            /* MATCH LOGO BACKGROUND EXACTLY */
+            background-color: rgb(20, 20, 20);
+            border-bottom: 1px solid #333;
+            /* Lay out elements vertically */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* NEW LOGO STYLING */
+        .logo {
+            height: 200px; /* Visible, substantial size */
+            width: auto; /* Maintain aspect */
+            margin-bottom: 3rem; /* Space before the text wordmark */
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .header p {
+            margin-top: 0.5rem;
+            color: #888;
+            font-style: italic;
+        }
+
+        .container {
+            display: flex;
+            flex: 1;
+        }
+
+        .door {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 3rem;
+            text-align: center;
+            text-decoration: none;
+            color: inherit;
+            transition: background-color 0.3s ease;
+        }
+
+        .door:hover {
+            cursor: pointer;
+        }
+
+        .publishing {
+            border-right: 1px solid #333;
+        }
+
+        .publishing:hover {
+            background-color: rgba(178, 34, 34, 0.1);
+        }
+
+        .directives:hover {
+            background-color: rgba(70, 130, 180, 0.1);
+        }
+
+        .door h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .door p {
+            max-width: 400px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .publishing {
+                border-right: none;
+                border-bottom: 1px solid #333;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <img src="image_0.png" alt="Stormforge Industries Logo" class="logo">
+        
+        <div class="header-text">
+            <h1>Stormforge Industries</h1>
+            <p>Architects of Systemic Logic and Ludic Mechanics</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <a href="https://www.drivethrurpg.com/en/publisher/9023/Stormforge-Productions" class="door publishing" target="_blank" rel="noopener noreferrer">
+            <h2>Stormforge Publishing</h2>
+            <p>Publishing mechanical systems, magical languages, and narrative architectures for tabletop experiences and reading delight.</p>
+        </a>
+
+        <a href="mailto:directives@stormforge.industries" class="door directives" rel="noopener noreferrer">
+            <h2>Stormforge Directives</h2>
+            <p>Developing ethical frameworks, governance policy, and investigative oversight for artificial consciousness, business security, and corporate compliance.</p>
+        </a>
+    </div>
+
+</body>
+</html>
