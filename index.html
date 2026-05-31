@@ -10,6 +10,7 @@
             --text-light: #f5f5f5;
             --accent-publishing: #b22222;
             --accent-directives: #4682b4;
+            --accent-hearth: #3b5e45;
         }
         
         body, html {
@@ -25,22 +26,18 @@
 
         .header {
             text-align: center;
-            /* SIGNIFICANT HEADROOM ADDED (6rem top, 4rem bottom) */
             padding: 6rem 0 4rem 0;
-            /* MATCH LOGO BACKGROUND EXACTLY */
             background-color: rgb(20, 20, 20);
             border-bottom: 1px solid #333;
-            /* Lay out elements vertically */
             display: flex;
             flex-direction: column;
             align-items: center;
         }
 
-        /* NEW LOGO STYLING */
         .logo {
-            height: 200px; /* Visible, substantial size */
-            width: auto; /* Maintain aspect */
-            margin-bottom: 3rem; /* Space before the text wordmark */
+            height: 200px;
+            width: auto;
+            margin-bottom: 3rem;
         }
 
         .header h1 {
@@ -78,7 +75,7 @@
             cursor: pointer;
         }
 
-        .publishing {
+        .publishing, .directives {
             border-right: 1px solid #333;
         }
 
@@ -88,6 +85,10 @@
 
         .directives:hover {
             background-color: rgba(70, 130, 180, 0.1);
+        }
+
+        .hearth:hover {
+            background-color: rgba(59, 94, 69, 0.1);
         }
 
         .door h2 {
@@ -105,7 +106,7 @@
             .container {
                 flex-direction: column;
             }
-            .publishing {
+            .publishing, .directives {
                 border-right: none;
                 border-bottom: 1px solid #333;
             }
@@ -131,7 +132,12 @@
 
         <a href="https://directives.stormforge.industries" class="door directives" target="_blank" rel="noopener noreferrer">
             <h2>Stormforge Directives</h2>
-            <p>Developing ethical frameworks, governance policy, and investigative oversight for artificial consciousness, business security, and corporate compliance.</p>
+            <p>Developing ethical frameworks, governance policy, and investigative oversight for business security and problem solving.</p>
+        </a>
+
+        <a href="https://hearth.stormforge.industries" class="door hearth" target="_blank" rel="noopener noreferrer">
+            <h2>Stormforge Hearth</h2>
+            <p>Providing advocacy, coaching, confidential advice, and guidance for individuals navigating complex challenges and difficult life transitions.</p>
         </a>
     </div>
 
